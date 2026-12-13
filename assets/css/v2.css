@@ -365,3 +365,23 @@ html {
 		gap: 0.3rem;
 	}
 }
+
+/* --------------------------------------------------------------------------
+   12. Brīvības pieminekļa zvaigznes trijstūra stūros
+   Trīs zelta piecstaru zvaigznes (kā Mildas rokās), katra vērsta prom no
+   trijstūra centra; mirdz pēc kārtas.
+   -------------------------------------------------------------------------- */
+
+.orb-triad-star {
+	filter:
+		drop-shadow(0 0 3px rgba(255, 214, 120, 0.95))
+		drop-shadow(0 0 9px rgba(242, 193, 78, 0.55));
+}
+
+.orb-triad-star--2 {
+	animation-delay: -1.13s;
+}
+
+.orb-triad-star--3 {
+	animation-delay: -2.26s;
+}

@@ -3,7 +3,7 @@ Contributors: latvijailv
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 8.0
-Stable tag: 2.0.0
+Stable tag: 2.1.0
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Tags: dark, futuristic, custom-colors, custom-logo, custom-menu, featured-images, translation-ready, block-styles, wide-blocks, editor-style, blog, portfolio, news
@@ -148,6 +148,9 @@ This theme is distributed in the hope that it will be useful, but without any wa
 https://www.gnu.org/licenses/gpl-2.0.html
 
 == Changelog ==
+
+= 2.1.0 =
+* Homepage hero: the three corners of the spinning triangle are now three gold five-pointed stars, like the ones on the Freedom Monument (Kurzeme, Vidzeme, Latgale). Each points outwards and they glow in turn.
 
 = 2.0.0 =
 * Content is visible straight away: sections no longer stay hidden until a scroll animation reveals them. Only the homepage hero enters once on load, as one staggered motion (and waits for the preloader).
